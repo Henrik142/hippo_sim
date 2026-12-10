@@ -110,6 +110,7 @@ install(PROGRAMS
   scripts/spawn_box.py
   scripts/generate_tag_poses.py
   scripts/generate_pool.py
+  scripts/copy_walls_to_scenario.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

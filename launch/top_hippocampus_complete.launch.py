@@ -28,6 +28,13 @@ def declare_args(launch_description: LaunchDescription) -> None:
         description='Use the frontier test world instead of spawning a pool.',
     )
     launch_description.add_action(action)
+    action = DeclareLaunchArgument(
+        'test_scene_file',
+        default_value='frontier_test_scene.sdf',
+        description='File name of the world in models/world used when '
+        'use_frontier_test_scene is true.',
+    )
+    launch_description.add_action(action)
 
 
 def generate_launch_description() -> LaunchDescription:
@@ -46,7 +53,8 @@ def generate_launch_description() -> LaunchDescription:
         launch_arguments={
             'use_frontier_test_scene': LaunchConfiguration(
                 'use_frontier_test_scene'
-            )
+            ),
+            'test_scene_file': LaunchConfiguration('test_scene_file'),
         }.items(),
     )
     launch_description.add_action(action)

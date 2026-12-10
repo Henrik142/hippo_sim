@@ -242,13 +242,13 @@
 
         <model name='obstacle_maze_1'>
             <static>true</static>
-            <pose>-2.95 0.55 -0.5 0 0 0</pose>
+            <pose>0.05 -2.65 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -266,13 +266,13 @@
 
         <model name='obstacle_maze_2'>
             <static>true</static>
-            <pose>-2.95 3.55 -0.5 0 0 0</pose>
+            <pose>0.05 -0.85 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -290,13 +290,13 @@
 
         <model name='obstacle_maze_3'>
             <static>true</static>
-            <pose>-1.95 2.55 -0.5 0 0 0</pose>
+            <pose>0.05 0.95 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -314,13 +314,13 @@
 
         <model name='obstacle_maze_4'>
             <static>true</static>
-            <pose>-1.95 3.55 -0.5 0 0 0</pose>
+            <pose>0.05 2.75 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -338,13 +338,13 @@
 
         <model name='obstacle_maze_5'>
             <static>true</static>
-            <pose>-0.95 -1.45 -0.5 0 0 0</pose>
+            <pose>1.85 -2.65 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -362,13 +362,13 @@
 
         <model name='obstacle_maze_6'>
             <static>true</static>
-            <pose>-0.95 0.55 -0.5 0 0 0</pose>
+            <pose>1.85 2.75 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.9 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -386,13 +386,13 @@
 
         <model name='obstacle_maze_7'>
             <static>true</static>
-            <pose>-0.95 3.55 -0.5 0 0 0</pose>
+            <pose>3.6 -2.65 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.8 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.8 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -410,13 +410,13 @@
 
         <model name='obstacle_maze_8'>
             <static>true</static>
-            <pose>0.05 1.55 -0.5 0 0 0</pose>
+            <pose>3.6 -0.85 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.8 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.8 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -434,13 +434,13 @@
 
         <model name='obstacle_maze_9'>
             <static>true</static>
-            <pose>2.05 -1.45 -0.5 0 0 0</pose>
+            <pose>3.6 2.75 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.8 0.1 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>1.8 0.1 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -458,13 +458,13 @@
 
         <model name='obstacle_maze_10'>
             <static>true</static>
-            <pose>2.05 -0.45 -0.5 0 0 0</pose>
+            <pose>-2.65 -3.55 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -482,13 +482,13 @@
 
         <model name='obstacle_maze_11'>
             <static>true</static>
-            <pose>2.05 1.55 -0.5 0 0 0</pose>
+            <pose>-2.65 1.85 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1.1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -506,13 +506,13 @@
 
         <model name='obstacle_maze_12'>
             <static>true</static>
-            <pose>4 -3.45 -0.5 0 0 0</pose>
+            <pose>-0.85 1.85 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -530,13 +530,13 @@
 
         <model name='obstacle_maze_13'>
             <static>true</static>
-            <pose>4 -2.45 -0.5 0 0 0</pose>
+            <pose>0.95 -3.55 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -554,13 +554,13 @@
 
         <model name='obstacle_maze_14'>
             <static>true</static>
-            <pose>4 -1.45 -0.5 0 0 0</pose>
+            <pose>0.95 -1.75 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -578,13 +578,13 @@
 
         <model name='obstacle_maze_15'>
             <static>true</static>
-            <pose>4 3.55 -0.5 0 0 0</pose>
+            <pose>0.95 0.05 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>1 0.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -602,13 +602,13 @@
 
         <model name='obstacle_maze_16'>
             <static>true</static>
-            <pose>-3.45 -0.95 -0.5 0 0 0</pose>
+            <pose>0.95 3.6 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.8 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.8 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -626,13 +626,13 @@
 
         <model name='obstacle_maze_17'>
             <static>true</static>
-            <pose>-3.45 2.05 -0.5 0 0 0</pose>
+            <pose>2.75 -1.75 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -650,13 +650,13 @@
 
         <model name='obstacle_maze_18'>
             <static>true</static>
-            <pose>-3.45 3.05 -0.5 0 0 0</pose>
+            <pose>2.75 1.85 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.9 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>
@@ -674,517 +674,13 @@
 
         <model name='obstacle_maze_19'>
             <static>true</static>
-            <pose>-2.45 -3.95 -0.5 0 0 0</pose>
+            <pose>2.75 3.6 -0.5 0 0 0</pose>
             <link name="link">
                 <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.8 2</size></box></geometry>
                 </collision>
                 <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_20'>
-            <static>true</static>
-            <pose>-2.45 -0.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_21'>
-            <static>true</static>
-            <pose>-2.45 3.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_22'>
-            <static>true</static>
-            <pose>-1.45 -2.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_23'>
-            <static>true</static>
-            <pose>-1.45 -0.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_24'>
-            <static>true</static>
-            <pose>-1.45 0.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_25'>
-            <static>true</static>
-            <pose>-1.45 3.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_26'>
-            <static>true</static>
-            <pose>-0.45 -2.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_27'>
-            <static>true</static>
-            <pose>-0.45 -1.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_28'>
-            <static>true</static>
-            <pose>-0.45 -0.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_29'>
-            <static>true</static>
-            <pose>-0.45 2.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_30'>
-            <static>true</static>
-            <pose>0.55 -2.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_31'>
-            <static>true</static>
-            <pose>0.55 -1.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_32'>
-            <static>true</static>
-            <pose>0.55 1.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_33'>
-            <static>true</static>
-            <pose>2.55 -2.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_34'>
-            <static>true</static>
-            <pose>2.55 0.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_35'>
-            <static>true</static>
-            <pose>2.55 2.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_36'>
-            <static>true</static>
-            <pose>3.55 -0.95 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_37'>
-            <static>true</static>
-            <pose>3.55 0.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_38'>
-            <static>true</static>
-            <pose>3.55 1.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_39'>
-            <static>true</static>
-            <pose>3.55 3.05 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1.1 2</size></box></geometry>
-                    <material>
-                        <ambient>1 1 1 1</ambient>
-                        <diffuse>1 1 1 1</diffuse>
-                        <specular>1 1 1 1</specular>
-                        <pbr>
-                            <metal>
-                                <metalness>1</metalness>
-                                <roughness>0.5</roughness>
-                            </metal>
-                        </pbr>
-                    </material>
-                </visual>
-            </link>
-        </model>
-
-        <model name='obstacle_maze_40'>
-            <static>true</static>
-            <pose>3.55 4 -0.5 0 0 0</pose>
-            <link name="link">
-                <collision name="collision">
-                    <geometry><box><size>0.1 1 2</size></box></geometry>
-                </collision>
-                <visual name="visual">
-                    <geometry><box><size>0.1 1 2</size></box></geometry>
+                    <geometry><box><size>0.1 1.8 2</size></box></geometry>
                     <material>
                         <ambient>1 1 1 1</ambient>
                         <diffuse>1 1 1 1</diffuse>

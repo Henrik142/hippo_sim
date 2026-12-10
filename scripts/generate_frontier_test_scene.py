@@ -17,9 +17,9 @@ num_cylinders = 5
 min_diameter = min_sidelength
 max_diameter = max_sidelength
 
-maze_num_rows = 9
-maze_num_cols = 9
-maze_occupancy_prob = 0.3
+maze_num_rows = 5
+maze_num_cols = 5
+maze_occupancy_prob = 0.5
 
 
 def format_number(value):
@@ -33,6 +33,7 @@ def get_scene_path():
         return source_scene_path
     return (get_package_share_path('hippo_sim') /
             'models/world/frontier_test_scene.sdf')
+
 
 def get_mod_scene_path():
     source_scene_path = (Path(__file__).resolve().parents[1] /
@@ -90,6 +91,7 @@ def remove_existing_obstacles(scene):
         re.DOTALL,
     )
     return obstacle_pattern.sub('', scene)
+
 
 def copy_obstacles(scene, scene_from):
     obstacle_pattern = re.compile(
@@ -279,6 +281,7 @@ def generate_maze(scene):
         raise ValueError('Could not find model [wall_1] in scene file')
     return scene.replace(wall_marker, obstacle_block + wall_marker, 1)
 
+
 def generate_new_scene():
     if world_x <= 0 or world_y <= 0:
         raise ValueError('world_x and world_y must be positive')
@@ -315,6 +318,7 @@ def generate_new_scene():
     scene_path.write_text(scene)
     print(f'Updated wall layout in [{scene_path}]')
 
+
 def save_scene():
     scene_path = get_scene_path()
     scene = scene_path.read_text()
@@ -325,7 +329,7 @@ def save_scene():
 
     scene = copy_obstacles(scene, scene_mod)
     scene_path.write_text(scene)
-    
+
     print(f'Copied obstacles from [{scene_mod_path}] to [{scene_path}]')
 
 

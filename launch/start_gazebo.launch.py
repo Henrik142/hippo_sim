@@ -26,11 +26,24 @@ def declare_launch_args(launch_description: LaunchDescription) -> None:
     )
     launch_description.add_action(action)
 
-    package_path = get_package_share_path('hippo_sim')
-    empty_world_file = str(package_path / 'models' / 'world' / 'empty.sdf')
-    frontier_world_file = str(
-        package_path / 'models' / 'world' / 'frontier_test_scene.sdf'
+    action = DeclareLaunchArgument(
+        name='test_scene_file',
+        default_value='frontier_test_scene.sdf',
+        description='File name of the world in models/world used when '
+        'use_frontier_test_scene is true.',
     )
+    launch_description.add_action(action)
+
+    package_path = get_package_share_path('hippo_sim')
+    world_dir = package_path / 'models' / 'world'
+    empty_world_file = str(world_dir / 'empty.sdf')
+    frontier_world_file = PythonExpression([
+        "'",
+        str(world_dir),
+        "/' + '",
+        LaunchConfiguration('test_scene_file'),
+        "'",
+    ])
     world_file = PythonExpression([
         "'",
         frontier_world_file,
